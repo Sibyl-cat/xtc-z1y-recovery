@@ -1,0 +1,22 @@
+# 刷机运行时自动生成的临时解包与日志目录
+Z1y_Recovery_Tool/ImageFiles/
+Z1y_Recovery_Tool/Log/
+Z1y_Recovery_Tool/result.txt
+Z1y_Recovery_Tool/download_result.txt
+
+# 个人设备 NV/IMEI/分区回读备份（含敏感设备唯一标识，严禁上传）
+Z1y_Recovery_Tool/NVBackup/
+Z1y_Recovery_Tool/ReadFlash/*.img
+Z1y_Recovery_Tool/ReadFlash/*.bin
+Z1y_Recovery_Tool/ReadFlash/*.nv
+
+# 超过 GitHub 单文件 100 MB 限制的固件大文件（建议通过 GitHub Releases 上传）
+# 如使用 Git LFS 管理，可注释掉下一行
+Z1y_Recovery_Tool/data/*.pac
+
+# 非救砖必需的本地实验/第三方文件
+SuperSUInstaller-master/
+*.apk
+pkg*.xml
+Thumbs.db
+.DS_Store
